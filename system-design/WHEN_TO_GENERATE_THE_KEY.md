@@ -25,3 +25,5 @@ It is a common mistake (an "antipattern") to generate a key by hashing the paylo
 
 **Analogy for Understanding:**
 Think of the idempotency key like a **Ticket Number** at a deli. When you walk in and decide you want a sandwich, you take a ticket (Generate Key). If you lose your place in line and ask the clerk "Did you make my sandwich yet?" you show them your ticket number. They check their counter; if they already made it, they give it to you. If they haven't, they make it now. Once you finish your sandwich and decide you want a *second* different sandwich, you must **take a new ticket** (New Key). Without a new ticket, the clerk would just look at your old one and say, "I already gave you that sandwich!"
+
+**[Next Topic](idempotency-http-headers-vs-body.md)**
